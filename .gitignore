@@ -1,0 +1,15 @@
+# Dependensi
+node_modules/
+.pnpm-store/
+.mops/
+
+# Hasil build frontend (dibuat ulang dengan `pnpm build`)
+src/frontend/dist/
+
+# Lingkungan dan alat
+.env
+.env.*
+.netlify/
+.dfx/
+.DS_Store
+*.log
